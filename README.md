@@ -120,42 +120,6 @@ Indítsd el a telepítési mappában lévő `Uninstall.exe` fájlt, vagy távol�
 
 ---
 
-## Fordítás forrásból
-
-<details>
-<summary><b>Build és kiadás készítése (`release.cmd`)</b></summary>
-
-<br>
-
-**Előfeltételek:** Rust toolchain (`x86_64-pc-windows-gnu` / MinGW) + `windres` (a `.exe` ikon beágyazásához).
-
-```cmd
-cargo build --release
-```
-
-A lefordított program: `target\release\mtasa_map_editor.exe`.
-
-**Telepítő és GitHub Release készítése** *(külső installer eszköz nem kell, a beépített .NET `csc.exe`-t használja)*:
-
-Futtasd a gyökérben lévő **`release.cmd`** fájlt:
-- `[1]` Teljes release build + helyi teszt telepítő (`dist\ProjectMapEditor_Setup.exe`)
-- `[2]` Gyors újracsomagolás a meglévő `target\release\mtasa_map_editor.exe`-ből
-- `[3]` Verzióléptetés a `Cargo.toml`-ban + build + feltöltés GitHub Releases-re (`gh` CLI vagy `GITHUB_TOKEN`)
-- `[4]` `dist` mappa megnyitása
-
-Parancssori kapcsolók:
-```cmd
-release.cmd --test
-release.cmd --repack
-release.cmd --publish
-```
-
-</details>
-
----
-
-<div align="center">
-
 <sub><b>ProjectMapEditor</b> · Készítette: <a href="https://github.com/ollmannpc">ollmannpc</a></sub>
 
 </div>
