@@ -120,6 +120,8 @@ Indítsd el a telepítési mappában lévő `Uninstall.exe` fájlt, vagy távol�
 
 ---
 
+<div align="center">
+
 <sub><b>ProjectMapEditor</b> · Készítette: <a href="https://github.com/ollmannpc">ollmannpc</a></sub>
 
 </div>
