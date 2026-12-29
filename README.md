@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/projectmapeditor.png" alt="ProjectMapEditor Logo" width="200" />
+<img src="projectmapeditor.png" alt="ProjectMapEditor Logo" width="200" />
 
 # ProjectMapEditor
 
